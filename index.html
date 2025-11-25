@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AN Hotel</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/img/ico.png" type="image/x-icon">
+</head>
+<body>
+   <!--Cabeçalho-->
+   <header class="header">
+    <nav>
+        <div class="navbar_container">
+            <a href="#" class="navbar_logo">
+                <img src="assets/img/logo.png" alt="Logo"/>
+            </a>
+
+            <!--MENU DESKTOP-->
+            <ul class="navbar_links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre nós</a></li>
+                <li><a href="#">Acomodações</a></li>
+                <li><a href="#">Restaurantes</a></li>
+                <li><a href="#">Galeria</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+
+            <!-- MENU MOBILE -->
+                <ul class="navbar_links" id="mobileMenu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre nós</a></li>
+                <li><a href="#">Acomodações</a></li>
+                <li><a href="#">Restaurantes</a></li>
+                <li><a href="#">Galeria</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+
+            <!--Busca-->
+            <div class="search-box">
+                <button class="search">
+                    <ion-icon name="search-outline"></ion-icon>
+                </button>
+                <input type="text" placeholder="Pesquisar..."/>
+             </div>
+
+             <!--Botão Mobile-->
+             <button class="navbar_toggle" aria-label="menu mobile">
+                <ion-icon name="menu-outline"></ion-icon>
+             </button>
+         </div>
+       </nav>
+     </header>
+
+     <!--Hero Section-->
+     <section class="hero-section">
+ 
+            <video autoplay muted loop>
+                <source src="assets/videos/18999949-uhd_3840_2160_60fps.mp4">
+            </video>
+        <div class="section_container hero_container">
+            <h1>Conforto e Elegância<br>em cada Detalhe</h1>           
+            <button class="btn">Reservar</button>
+         </div>
+     </section>
+
+    <!-- RESERVA -->
+        <section class="reserva">
+            <div class="reserva_container">
+                <div class="input-box">
+                    <ion-icon name="calendar-outline"></ion-icon>
+                    <input type="text" placeholder="check-in">
+                </div>
+
+                <div class="input-box">
+                    <ion-icon name="calendar-outline"></ion-icon>
+                    <input type="text" placeholder="check-out">
+                </div>
+
+                <div class="input-box">
+                    <ion-icon name="person-outline"></ion-icon>
+                    <select>
+                        <option selection disabled>nº de adultos</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                <button class="btn">Procurar</button>
+            </div>
+        </section>
+        <!-- SOBRE NÓS -->
+    <section class="about-section">
+        <div class="about-container">
+<div class="about-grid">
+                <!--coluna 1-->
+                <div class="about-column">
+                    <div class="about-card">
+                        <img src="assets/img/academia.png" alt="Lazer">
+                    </div>
+                    <div class="about-card">
+                        <img src="assets/img/quarto.png" alt="Quarto">
+                    </div>
+                </div>
+
+                <!--coluna 2-->
+                <div class="about-column">
+                    <div class="about-card">
+                        <img src="assets/img/retaurante.png" alt="Café">
+                    </div>
+                    <div class="about-card">
+                        <img src="assets/img/varanda.png" alt="Academia">
+                    </div>
+                </div>
+            </div>
+            
+             
+            <!-- </div> -->
+
+             <!-- coluna direira -->
+             <div class="about-content">
+                <p class="section-subheader">Sobre nós</p>
+                <h2 class="section-header">Descubra o nosso paraíso</h2>
+                <p class="section-description">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptate possimus inventore aperiam error doloremque assumenda vel maiores ipsum, minus quod nostrum porro omnis reprehenderit cum unde. Unde sequi vitae facere.
+                </p>
+                <button class="btn">Reservar</button>
+             </div>
+
+        </div>
+    </section>
+
+    <!-- Equipe Sobre -->
+    <section class="equipe">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Conheça Nossa Equipe</h2>
+          <p>
+            Profissionais dedicados que fazem a diferença na sua experiência
+          </p>
+        </div>
+
+        <div class="cards-equipe">
+          <!-- Membro 1 -->
+          <article class="card membro1">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>The Rock</h3>
+            <p>Gerente de hospitalidade, sempre atento a cada detalhe.</p>
+          </article>
+
+          <!-- Membro 2 -->
+          <article class="card membro2">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>Chris Hemsworth</h3>
+            <p>
+              Chef internacional, responsável pela alta gastronomia do hotel.
+            </p>
+          </article>
+
+          <!-- Membro 3 -->
+          <article class="card membro3">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>Henry Cavill</h3>
+            <p>
+              Coordenador de eventos, transforma cada ocasião em uma experiência
+              única.
+            </p>
+          </article>
+
+          <!-- Membro 4 -->
+          <article class="card membro4">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>Emma Watson</h3>
+            <p>Relações públicas e responsável pela experiência do hóspede.</p>
+          </article>
+
+          <!-- Membro 5 -->
+          <article class="card membro5">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>Gal Gadot</h3>
+            <p>
+              Gestora de marketing, responsável pela imagem e divulgação do
+              hotel.
+            </p>
+          </article>
+
+          <!-- Membro 6 -->
+          <article class="card membro6">
+            <div class="avatar">
+              <div class="overlay">
+                <div class="social">
+                  <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+                  <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                </div>
+              </div>
+            </div>
+            <h3>Jason Momoa</h3>
+            <p>
+              Responsável pela sustentabilidade e gestão ambiental do resort.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+     <!-- ionic -->
+      <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+     <script src="assets/js/script.js"></script>
+
+   </body>
+</html>
